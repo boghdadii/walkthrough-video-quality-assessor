@@ -10,6 +10,27 @@ An interpretable computer vision and fuzzy logic pipeline that assesses walkthro
 3. **Quantitative Validation & Visualization (`src/evaluate.py`, `src/render_video.py`):** Validates fuzzy risk scores against downstream ORB tracking collapse using Spearman's rank correlation and renders an annotated HUD video.
 4. **Downstream 3D Depth Impact (`src/depth_check.py`):** Runs **Depth Anything V2** (`Depth-Anything-V2-Small-hf`) on the cleanest GREEN frame vs. a RED-flagged motion-blur frame to demonstrate how poor capture quality degrades 3D structural recovery.
 
+## Explainable AI: Mamdani Fuzzy Inference System
+Unlike black-box deep learning classifiers that require post-hoc approximations (e.g., Grad-CAM), this pipeline uses an **inherently interpretable Mamdani fuzzy rule base** (`scikit-fuzzy`) so every risk score is directly traceable to human-readable rules and actionable field guidance.
+
+### Linguistic Variables & Membership Functions
+* **Sharpness (Laplacian Variance, `0–160`):** `low` (trapezoidal `[0, 0, 12, 30]`), `medium` (triangular `[18, 45, 75]`), `high` (trapezoidal `[60, 85, 160, 160]`)
+* **Exposure Error (`0.0–0.70`):** `good` (trapezoidal `[0, 0, 0.08, 0.16]`), `moderate` (triangular `[0.10, 0.22, 0.35]`), `poor` (trapezoidal `[0.28, 0.40, 0.70, 0.70]`)
+* **Motion Magnitude (Farneback Flow px, `0–20`):** `slow` (trapezoidal `[0, 0, 1.8, 3.2]`), `moderate` (triangular `[2.2, 4.2, 6.5]`), `fast` (trapezoidal `[5.0, 7.5, 20.0, 20.0]`)
+* **Output — Capture Risk (`0–100`, Centroid Defuzzification):** `low` (GREEN: `0–35`), `medium` (AMBER: `36–65`), `high` (RED: `66–100`)
+
+### Core Rule Base
+| Condition (IF) | Consequent (THEN) | Field Action |
+| :--- | :--- | :--- |
+| `sharpness` is **low** OR `motion` is **fast** OR `exposure` is **poor** | `risk` is **high (RED)** | Slow down / stabilize / add lighting & recapture segment |
+| `sharpness` is **medium** AND (`motion` is **moderate** OR `exposure` is **moderate**) | `risk` is **medium (AMBER)** | Flag segment for review before leaving site |
+| `sharpness` is **high/medium** AND `exposure` is **good** AND `motion` is **slow** | `risk` is **low (GREEN)** | Good capture quality — no action needed |
+
+### Sample Real-Time Explanations
+* `t=0.20s` | **GREEN (17.75)** | `Good capture quality — no action needed.`
+* `t=2.62s` | **AMBER (50.00)** | `Detected moderate blur (sharpness=41.8), elevated motion (flow=4.8px) -> review segment before leaving site.`
+* `t=20.13s` | **RED (83.46)** | `Detected moderate blur (sharpness=32.1), fast camera movement (flow=8.2px) -> slow down walking/panning speed.`
+
 ## Key Results
 Evaluated across 364 sampled frames of a multi-condition indoor walkthrough (steady walk, fast panning, poor lighting, low-texture walls):
 
