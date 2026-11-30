@@ -1,0 +1,10 @@
+opencv-python
+numpy
+pandas
+matplotlib
+scipy
+scikit-fuzzy
+networkx
+torch
+transformers
+pillow

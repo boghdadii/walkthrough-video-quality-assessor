@@ -1,0 +1,365 @@
+frame_idx,time_sec,sharpness,mean_brightness,clipped_ratio,exposure_error,motion_mag,good_matches,inlier_count,inlier_ratio,capture_risk,status,explanation
+0,0.0,73.37,123.36,0.0015,0.034,0.0,0,0,0.0,18.07,GREEN (Good),Good capture quality — no action needed.
+6,0.2,75.71,123.92,0.0015,0.0296,1.835,347,343,0.9885,17.75,GREEN (Good),Good capture quality — no action needed.
+12,0.4,80.98,124.42,0.0016,0.0257,2.677,345,335,0.971,30.14,GREEN (Good),Good capture quality — no action needed.
+18,0.6,82.72,124.86,0.0016,0.0222,2.988,339,331,0.9764,40.63,AMBER (Review),Good capture quality — no action needed.
+24,0.81,92.42,124.96,0.0016,0.0215,2.81,329,325,0.9878,34.26,GREEN (Good),Good capture quality — no action needed.
+30,1.01,103.51,124.88,0.0017,0.0223,3.879,319,310,0.9718,50.0,AMBER (Review),Detected elevated motion (flow=3.9px) -> review segment before leaving site.
+36,1.21,86.26,125.53,0.0018,0.0173,4.257,343,296,0.863,50.0,AMBER (Review),Detected elevated motion (flow=4.3px) -> review segment before leaving site.
+42,1.41,74.17,125.65,0.0019,0.0164,4.392,340,299,0.8794,50.0,AMBER (Review),Detected elevated motion (flow=4.4px) -> review segment before leaving site.
+48,1.61,73.87,125.41,0.002,0.0184,4.26,351,323,0.9202,50.0,AMBER (Review),Detected elevated motion (flow=4.3px) -> review segment before leaving site.
+54,1.81,77.27,125.09,0.0021,0.021,3.791,353,341,0.966,50.0,AMBER (Review),Detected elevated motion (flow=3.8px) -> review segment before leaving site.
+60,2.01,78.78,124.28,0.0023,0.0275,3.996,316,256,0.8101,50.0,AMBER (Review),Detected elevated motion (flow=4.0px) -> review segment before leaving site.
+66,2.21,72.24,124.0,0.0023,0.0298,4.557,338,285,0.8432,50.0,AMBER (Review),Detected elevated motion (flow=4.6px) -> review segment before leaving site.
+72,2.42,73.72,123.76,0.0024,0.0318,4.602,347,286,0.8242,50.0,AMBER (Review),Detected elevated motion (flow=4.6px) -> review segment before leaving site.
+78,2.62,41.79,123.73,0.0026,0.0321,4.778,310,254,0.8194,50.0,AMBER (Review),"Detected moderate blur (sharpness=41.8), elevated motion (flow=4.8px) -> review segment before leaving site."
+84,2.82,57.03,123.12,0.0027,0.037,3.787,299,242,0.8094,50.0,AMBER (Review),Detected elevated motion (flow=3.8px) -> review segment before leaving site.
+90,3.02,83.68,122.35,0.003,0.0434,3.816,325,307,0.9446,50.0,AMBER (Review),Detected elevated motion (flow=3.8px) -> review segment before leaving site.
+96,3.22,83.92,122.17,0.0033,0.0451,4.214,359,336,0.9359,50.0,AMBER (Review),Detected elevated motion (flow=4.2px) -> review segment before leaving site.
+102,3.42,74.04,122.07,0.0035,0.046,3.924,349,334,0.957,50.0,AMBER (Review),Detected elevated motion (flow=3.9px) -> review segment before leaving site.
+108,3.62,71.16,121.61,0.0039,0.0501,3.31,330,318,0.9636,50.0,AMBER (Review),Good capture quality — no action needed.
+114,3.83,79.8,121.07,0.0042,0.0547,3.596,345,304,0.8812,50.0,AMBER (Review),Detected elevated motion (flow=3.6px) -> review segment before leaving site.
+120,4.03,91.8,120.23,0.0044,0.0614,3.74,345,339,0.9826,50.0,AMBER (Review),Detected elevated motion (flow=3.7px) -> review segment before leaving site.
+126,4.23,89.44,119.46,0.0027,0.0657,3.413,340,319,0.9382,50.0,AMBER (Review),Good capture quality — no action needed.
+132,4.43,91.88,118.43,0.0012,0.0723,3.398,335,262,0.7821,50.0,AMBER (Review),Good capture quality — no action needed.
+138,4.63,87.28,118.27,0.001,0.0734,4.844,328,265,0.8079,50.0,AMBER (Review),Detected elevated motion (flow=4.8px) -> review segment before leaving site.
+144,4.83,70.64,118.45,0.0011,0.0721,4.823,338,279,0.8254,50.0,AMBER (Review),Detected elevated motion (flow=4.8px) -> review segment before leaving site.
+150,5.03,84.78,117.88,0.0011,0.0766,3.959,324,315,0.9722,50.0,AMBER (Review),Detected elevated motion (flow=4.0px) -> review segment before leaving site.
+156,5.23,87.14,117.67,0.0011,0.0783,3.825,340,335,0.9853,50.0,AMBER (Review),Detected elevated motion (flow=3.8px) -> review segment before leaving site.
+162,5.44,86.58,116.64,0.0013,0.0864,4.222,322,307,0.9534,50.0,AMBER (Review),Detected elevated motion (flow=4.2px) -> review segment before leaving site.
+168,5.64,68.96,115.5,0.0013,0.0955,4.606,317,307,0.9685,50.0,AMBER (Review),Detected elevated motion (flow=4.6px) -> review segment before leaving site.
+174,5.84,62.79,114.37,0.0013,0.1043,4.164,353,338,0.9575,50.0,AMBER (Review),Detected elevated motion (flow=4.2px) -> review segment before leaving site.
+180,6.04,71.55,112.67,0.0015,0.1178,3.377,321,319,0.9938,50.0,AMBER (Review),Good capture quality — no action needed.
+186,6.24,69.77,111.94,0.0015,0.1235,3.4,332,323,0.9729,50.0,AMBER (Review),Good capture quality — no action needed.
+192,6.44,78.38,111.69,0.0016,0.1256,4.148,331,304,0.9184,50.0,AMBER (Review),Detected elevated motion (flow=4.1px) -> review segment before leaving site.
+198,6.64,73.51,112.28,0.0017,0.1211,3.967,308,278,0.9026,50.0,AMBER (Review),Detected elevated motion (flow=4.0px) -> review segment before leaving site.
+204,6.84,48.65,113.26,0.0017,0.1134,3.818,320,284,0.8875,50.0,AMBER (Review),Detected elevated motion (flow=3.8px) -> review segment before leaving site.
+210,7.05,70.49,113.04,0.002,0.1154,3.16,294,256,0.8707,48.04,AMBER (Review),Good capture quality — no action needed.
+216,7.25,67.46,113.06,0.002,0.1153,4.501,314,307,0.9777,50.0,AMBER (Review),Detected elevated motion (flow=4.5px) -> review segment before leaving site.
+222,7.45,85.61,113.4,0.0021,0.1127,5.305,310,298,0.9613,56.83,AMBER (Review),Detected elevated motion (flow=5.3px) -> review segment before leaving site.
+228,7.65,73.1,114.85,0.0021,0.1013,3.519,341,312,0.915,50.0,AMBER (Review),Detected elevated motion (flow=3.5px) -> review segment before leaving site.
+234,7.85,70.03,116.65,0.0022,0.0873,2.626,329,291,0.8845,28.83,GREEN (Good),Good capture quality — no action needed.
+240,8.05,78.15,117.95,0.0024,0.0773,2.171,335,326,0.9731,17.42,GREEN (Good),Good capture quality — no action needed.
+246,8.25,74.57,119.56,0.0024,0.0647,2.049,327,323,0.9878,17.9,GREEN (Good),Good capture quality — no action needed.
+252,8.46,73.1,121.0,0.0025,0.0535,2.709,334,326,0.976,31.09,GREEN (Good),Good capture quality — no action needed.
+258,8.66,67.01,122.26,0.0027,0.0438,2.351,338,315,0.932,25.15,GREEN (Good),Good capture quality — no action needed.
+264,8.86,63.16,123.52,0.0026,0.0338,2.85,334,305,0.9132,35.59,GREEN (Good),Good capture quality — no action needed.
+270,9.06,84.64,123.97,0.0025,0.0302,2.638,325,311,0.9569,29.0,GREEN (Good),Good capture quality — no action needed.
+276,9.26,70.76,124.84,0.0024,0.0233,2.419,358,350,0.9777,24.51,GREEN (Good),Good capture quality — no action needed.
+282,9.46,65.28,125.18,0.0022,0.0204,3.308,313,305,0.9744,50.0,AMBER (Review),Good capture quality — no action needed.
+288,9.66,78.26,125.08,0.0019,0.0209,3.005,320,309,0.9656,41.3,AMBER (Review),Good capture quality — no action needed.
+294,9.86,80.7,124.96,0.0018,0.0217,2.887,307,270,0.8795,36.87,AMBER (Review),Good capture quality — no action needed.
+300,10.07,98.49,124.97,0.0019,0.0218,2.789,309,289,0.9353,33.58,GREEN (Good),Good capture quality — no action needed.
+306,10.27,86.47,125.14,0.002,0.0205,3.242,319,316,0.9906,50.0,AMBER (Review),Good capture quality — no action needed.
+312,10.47,93.14,124.99,0.0021,0.0218,3.331,335,315,0.9403,50.0,AMBER (Review),Good capture quality — no action needed.
+318,10.67,96.82,124.78,0.0023,0.0236,3.966,328,314,0.9573,50.0,AMBER (Review),Detected elevated motion (flow=4.0px) -> review segment before leaving site.
+324,10.87,111.19,124.06,0.0023,0.0293,4.114,324,311,0.9599,50.0,AMBER (Review),Detected elevated motion (flow=4.1px) -> review segment before leaving site.
+330,11.07,92.11,124.51,0.0026,0.026,3.7,334,317,0.9491,50.0,AMBER (Review),Detected elevated motion (flow=3.7px) -> review segment before leaving site.
+336,11.27,88.84,124.35,0.0025,0.0272,3.889,333,315,0.9459,50.0,AMBER (Review),Detected elevated motion (flow=3.9px) -> review segment before leaving site.
+342,11.48,112.09,124.49,0.0026,0.0262,4.123,343,314,0.9155,50.0,AMBER (Review),Detected elevated motion (flow=4.1px) -> review segment before leaving site.
+348,11.68,82.08,125.3,0.0027,0.0199,4.276,313,303,0.9681,50.0,AMBER (Review),Detected elevated motion (flow=4.3px) -> review segment before leaving site.
+354,11.88,60.52,125.86,0.0029,0.0158,4.199,283,267,0.9435,50.0,AMBER (Review),Detected elevated motion (flow=4.2px) -> review segment before leaving site.
+360,12.08,78.45,127.76,0.0032,0.0052,4.455,289,261,0.9031,50.0,AMBER (Review),Detected elevated motion (flow=4.5px) -> review segment before leaving site.
+366,12.28,87.92,128.76,0.0035,0.0134,3.835,318,294,0.9245,50.0,AMBER (Review),Detected elevated motion (flow=3.8px) -> review segment before leaving site.
+372,12.48,95.62,129.15,0.0037,0.0166,3.382,344,335,0.9738,50.0,AMBER (Review),Good capture quality — no action needed.
+378,12.68,100.42,129.27,0.0038,0.0177,3.492,331,322,0.9728,50.0,AMBER (Review),Good capture quality — no action needed.
+384,12.88,108.09,129.01,0.0043,0.0162,3.698,329,316,0.9605,50.0,AMBER (Review),Detected elevated motion (flow=3.7px) -> review segment before leaving site.
+390,13.09,87.88,128.99,0.004,0.0158,4.236,338,307,0.9083,50.0,AMBER (Review),Detected elevated motion (flow=4.2px) -> review segment before leaving site.
+396,13.29,91.48,128.54,0.0049,0.013,3.8,357,342,0.958,50.0,AMBER (Review),Detected elevated motion (flow=3.8px) -> review segment before leaving site.
+402,13.49,99.94,128.29,0.0049,0.0111,3.17,322,278,0.8634,48.52,AMBER (Review),Good capture quality — no action needed.
+408,13.69,99.57,128.25,0.0048,0.0107,3.085,346,334,0.9653,44.63,AMBER (Review),Good capture quality — no action needed.
+414,13.89,106.08,127.94,0.0055,0.0089,2.94,317,312,0.9842,38.79,AMBER (Review),Good capture quality — no action needed.
+420,14.09,90.87,127.9,0.0061,0.0092,2.527,345,324,0.9391,25.91,GREEN (Good),Good capture quality — no action needed.
+426,14.29,82.08,127.68,0.0065,0.0079,2.746,327,302,0.9235,32.22,GREEN (Good),Good capture quality — no action needed.
+432,14.5,70.54,127.64,0.006,0.007,2.72,339,319,0.941,31.42,GREEN (Good),Good capture quality — no action needed.
+438,14.7,74.05,127.57,0.0071,0.0076,2.334,341,328,0.9619,21.27,GREEN (Good),Good capture quality — no action needed.
+444,14.9,95.96,127.54,0.0074,0.0077,2.475,335,326,0.9731,24.51,GREEN (Good),Good capture quality — no action needed.
+450,15.1,92.72,128.33,0.0082,0.0147,3.347,357,343,0.9608,50.0,AMBER (Review),Good capture quality — no action needed.
+456,15.3,89.38,129.63,0.009,0.0257,3.783,361,348,0.964,50.0,AMBER (Review),Detected elevated motion (flow=3.8px) -> review segment before leaving site.
+462,15.5,76.59,130.38,0.0095,0.0321,3.344,359,350,0.9749,50.0,AMBER (Review),Good capture quality — no action needed.
+468,15.7,51.62,130.14,0.0063,0.027,2.839,352,341,0.9688,35.22,GREEN (Good),Good capture quality — no action needed.
+474,15.9,78.61,129.35,0.0031,0.0176,2.95,355,351,0.9887,39.17,AMBER (Review),Good capture quality — no action needed.
+480,16.11,71.63,129.05,0.0017,0.0138,3.725,352,345,0.9801,50.0,AMBER (Review),Detected elevated motion (flow=3.7px) -> review segment before leaving site.
+486,16.31,48.83,128.69,0.0018,0.0111,3.512,282,273,0.9681,50.0,AMBER (Review),Detected elevated motion (flow=3.5px) -> review segment before leaving site.
+492,16.51,82.51,127.42,0.0019,0.0025,3.604,264,262,0.9924,50.0,AMBER (Review),Detected elevated motion (flow=3.6px) -> review segment before leaving site.
+498,16.71,69.39,127.36,0.0013,0.0024,3.484,345,339,0.9826,50.0,AMBER (Review),Good capture quality — no action needed.
+504,16.91,86.01,127.13,0.0013,0.0042,2.775,334,329,0.985,33.13,GREEN (Good),Good capture quality — no action needed.
+510,17.11,82.76,127.54,0.0013,0.0017,3.162,347,318,0.9164,48.14,AMBER (Review),Good capture quality — no action needed.
+516,17.31,92.45,128.12,0.0016,0.0065,3.633,348,343,0.9856,50.0,AMBER (Review),Detected elevated motion (flow=3.6px) -> review segment before leaving site.
+522,17.51,86.84,128.69,0.0015,0.0109,3.321,368,359,0.9755,50.0,AMBER (Review),Good capture quality — no action needed.
+528,17.72,77.31,129.0,0.0015,0.0132,2.346,331,313,0.9456,21.16,GREEN (Good),Good capture quality — no action needed.
+534,17.92,80.16,129.32,0.0015,0.0157,2.744,342,335,0.9795,32.16,GREEN (Good),Good capture quality — no action needed.
+540,18.12,93.87,129.47,0.0016,0.0171,2.82,334,326,0.976,34.59,GREEN (Good),Good capture quality — no action needed.
+546,18.32,96.75,130.02,0.0018,0.0216,3.908,315,313,0.9937,50.0,AMBER (Review),Detected elevated motion (flow=3.9px) -> review segment before leaving site.
+552,18.52,96.69,130.12,0.0021,0.0226,3.883,332,330,0.994,50.0,AMBER (Review),Detected elevated motion (flow=3.9px) -> review segment before leaving site.
+558,18.72,98.56,129.54,0.0021,0.0181,4.493,351,346,0.9858,50.0,AMBER (Review),Detected elevated motion (flow=4.5px) -> review segment before leaving site.
+564,18.92,87.65,128.15,0.0024,0.0074,6.42,323,322,0.9969,80.25,RED (Recapture),Detected fast camera movement (flow=6.4px) -> slow down walking/panning speed.
+570,19.13,91.79,127.68,0.0023,0.0037,5.523,333,332,0.997,61.34,AMBER (Review),Detected elevated motion (flow=5.5px) -> review segment before leaving site.
+576,19.33,101.73,127.52,0.0023,0.0024,3.208,364,360,0.989,50.0,AMBER (Review),Good capture quality — no action needed.
+582,19.53,104.88,127.43,0.0024,0.0029,3.765,342,323,0.9444,50.0,AMBER (Review),Detected elevated motion (flow=3.8px) -> review segment before leaving site.
+588,19.73,91.55,127.83,0.0023,0.0049,5.035,355,352,0.9915,50.83,AMBER (Review),Detected elevated motion (flow=5.0px) -> review segment before leaving site.
+594,19.93,89.05,127.87,0.0027,0.0057,5.839,330,323,0.9788,67.71,RED (Recapture),Detected elevated motion (flow=5.8px) -> review segment before leaving site.
+600,20.13,32.13,127.57,0.0023,0.0029,8.194,141,134,0.9504,83.46,RED (Recapture),"Detected moderate blur (sharpness=32.1), fast camera movement (flow=8.2px) -> slow down walking/panning speed."
+606,20.33,2.45,146.29,0.0,0.1474,2.742,10,5,0.5,78.8,RED (Recapture),Detected severe blur/low texture (sharpness=2.5) -> hold camera steady and ensure textured surfaces are in view.
+612,20.53,1.31,169.19,0.0,0.327,0.581,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.3), poor lighting/exposure (err=0.33) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+618,20.74,1.02,165.87,0.0,0.3009,1.645,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.0), poor lighting/exposure (err=0.30) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+624,20.94,2.59,123.4,0.006,0.0382,0.348,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=2.6) -> hold camera steady and ensure textured surfaces are in view.
+630,21.14,28.39,125.23,0.0064,0.0242,8.338,5,0,0.0,83.46,RED (Recapture),"Detected moderate blur (sharpness=28.4), fast camera movement (flow=8.3px) -> slow down walking/panning speed."
+636,21.34,63.97,126.12,0.008,0.0188,2.173,286,269,0.9406,18.66,GREEN (Good),Good capture quality — no action needed.
+642,21.54,1.39,102.61,0.0,0.1952,7.739,15,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.4), fast camera movement (flow=7.7px), uneven exposure (err=0.20) -> hold camera steady and ensure textured surfaces are in view; slow down walking/panning speed."
+648,21.74,2.52,166.31,0.0034,0.3078,1.284,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=2.5), poor lighting/exposure (err=0.31) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+654,21.94,2.11,166.53,0.0063,0.3124,0.573,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=2.1), poor lighting/exposure (err=0.31) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+660,22.15,1.67,131.98,0.0054,0.0405,1.55,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.7) -> hold camera steady and ensure textured surfaces are in view.
+666,22.35,23.34,126.51,0.0062,0.014,7.462,2,0,0.0,83.41,RED (Recapture),"Detected moderate blur (sharpness=23.3), fast camera movement (flow=7.5px) -> slow down walking/panning speed."
+672,22.55,37.11,129.35,0.0047,0.0192,2.659,286,267,0.9336,29.61,GREEN (Good),Detected moderate blur (sharpness=37.1) -> review segment before leaving site.
+678,22.75,20.38,130.5,0.0038,0.0274,6.701,279,276,0.9892,82.43,RED (Recapture),"Detected moderate blur (sharpness=20.4), fast camera movement (flow=6.7px) -> slow down walking/panning speed."
+684,22.95,1.26,110.75,0.0,0.1314,1.455,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.3) -> hold camera steady and ensure textured surfaces are in view.
+690,23.15,8.78,165.28,0.0109,0.3072,1.718,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=8.8), poor lighting/exposure (err=0.31) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+696,23.35,1.97,156.65,0.0,0.2286,1.98,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=2.0), uneven exposure (err=0.23) -> hold camera steady and ensure textured surfaces are in view."
+702,23.55,2.34,132.99,0.0046,0.0477,1.223,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=2.3) -> hold camera steady and ensure textured surfaces are in view.
+708,23.76,71.76,122.51,0.0046,0.0438,9.537,1,0,0.0,83.46,RED (Recapture),Detected fast camera movement (flow=9.5px) -> slow down walking/panning speed.
+714,23.96,18.68,131.92,0.0032,0.0379,5.707,108,93,0.8611,71.59,RED (Recapture),"Detected severe blur/low texture (sharpness=18.7), elevated motion (flow=5.7px) -> hold camera steady and ensure textured surfaces are in view."
+720,24.16,17.65,134.78,0.0036,0.0607,3.032,137,121,0.8832,71.16,RED (Recapture),Detected severe blur/low texture (sharpness=17.6) -> hold camera steady and ensure textured surfaces are in view.
+726,24.36,0.75,154.09,0.0,0.2086,1.085,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.8), uneven exposure (err=0.21) -> hold camera steady and ensure textured surfaces are in view."
+732,24.56,1.73,104.2,0.0064,0.1891,0.236,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.7), uneven exposure (err=0.19) -> hold camera steady and ensure textured surfaces are in view."
+738,24.76,3.03,136.16,0.0592,0.1272,1.107,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=3.0) -> hold camera steady and ensure textured surfaces are in view.
+744,24.96,3.22,118.58,0.043,0.113,1.228,11,9,0.8182,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=3.2) -> hold camera steady and ensure textured surfaces are in view.
+750,25.16,8.78,113.86,0.0053,0.1123,2.162,16,7,0.4375,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=8.8) -> hold camera steady and ensure textured surfaces are in view.
+756,25.37,12.35,109.93,0.0018,0.1396,5.43,2,0,0.0,76.54,RED (Recapture),"Detected severe blur/low texture (sharpness=12.3), elevated motion (flow=5.4px) -> hold camera steady and ensure textured surfaces are in view."
+762,25.57,22.89,112.52,0.0,0.1175,4.963,4,0,0.0,65.24,AMBER (Review),"Detected moderate blur (sharpness=22.9), elevated motion (flow=5.0px) -> review segment before leaving site."
+768,25.77,19.22,113.47,0.0,0.1101,5.778,9,8,0.8889,71.78,RED (Recapture),"Detected severe blur/low texture (sharpness=19.2), elevated motion (flow=5.8px) -> hold camera steady and ensure textured surfaces are in view."
+774,25.97,5.79,120.71,0.0,0.0532,5.445,11,10,0.9091,73.58,RED (Recapture),"Detected severe blur/low texture (sharpness=5.8), elevated motion (flow=5.4px) -> hold camera steady and ensure textured surfaces are in view."
+780,26.17,1.94,148.48,0.0,0.1645,2.358,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.9), uneven exposure (err=0.16) -> hold camera steady and ensure textured surfaces are in view."
+786,26.37,1.32,170.3,0.0,0.3357,0.088,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.3), poor lighting/exposure (err=0.34) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+792,26.57,1.0,178.17,0.0,0.3974,0.01,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.0), poor lighting/exposure (err=0.40) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+798,26.78,0.29,174.32,0.0,0.3672,0.007,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.3), poor lighting/exposure (err=0.37) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+804,26.98,0.36,162.37,0.0,0.2735,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.4), uneven exposure (err=0.27) -> hold camera steady and ensure textured surfaces are in view."
+810,27.18,0.45,159.15,0.0,0.2482,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.5), uneven exposure (err=0.25) -> hold camera steady and ensure textured surfaces are in view."
+816,27.38,0.58,157.63,0.0,0.2363,0.001,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.6), uneven exposure (err=0.24) -> hold camera steady and ensure textured surfaces are in view."
+822,27.58,0.61,157.81,0.0,0.2378,0.002,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.6), uneven exposure (err=0.24) -> hold camera steady and ensure textured surfaces are in view."
+828,27.78,0.65,157.47,0.0003,0.2353,0.006,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.7), uneven exposure (err=0.24) -> hold camera steady and ensure textured surfaces are in view."
+834,27.98,1.0,156.03,0.0,0.2238,0.083,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.0), uneven exposure (err=0.22) -> hold camera steady and ensure textured surfaces are in view."
+840,28.18,2.15,154.33,0.0,0.2105,0.022,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=2.1), uneven exposure (err=0.21) -> hold camera steady and ensure textured surfaces are in view."
+846,28.39,4.65,153.17,0.0,0.2014,0.068,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=4.7), uneven exposure (err=0.20) -> hold camera steady and ensure textured surfaces are in view."
+852,28.59,7.31,152.2,0.0,0.1937,0.179,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=7.3), uneven exposure (err=0.19) -> hold camera steady and ensure textured surfaces are in view."
+858,28.79,7.93,151.16,0.0,0.1855,0.281,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=7.9), uneven exposure (err=0.19) -> hold camera steady and ensure textured surfaces are in view."
+864,28.99,6.34,150.53,0.0,0.1806,0.269,1,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=6.3), uneven exposure (err=0.18) -> hold camera steady and ensure textured surfaces are in view."
+870,29.19,9.24,151.09,0.0,0.185,0.349,2,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=9.2), uneven exposure (err=0.18) -> hold camera steady and ensure textured surfaces are in view."
+876,29.39,7.78,151.98,0.0,0.192,0.43,4,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=7.8), uneven exposure (err=0.19) -> hold camera steady and ensure textured surfaces are in view."
+882,29.59,1.17,151.55,0.0,0.1886,0.105,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.2), uneven exposure (err=0.19) -> hold camera steady and ensure textured surfaces are in view."
+888,29.8,1.14,152.92,0.0,0.1993,0.009,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.1), uneven exposure (err=0.20) -> hold camera steady and ensure textured surfaces are in view."
+894,30.0,0.82,153.87,0.0,0.2068,0.007,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.8), uneven exposure (err=0.21) -> hold camera steady and ensure textured surfaces are in view."
+900,30.2,3.48,152.4,0.0,0.1953,0.027,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=3.5), uneven exposure (err=0.20) -> hold camera steady and ensure textured surfaces are in view."
+906,30.4,1.37,147.94,0.0,0.1603,0.04,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.4), uneven exposure (err=0.16) -> hold camera steady and ensure textured surfaces are in view."
+912,30.6,0.96,145.4,0.0,0.1404,0.011,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.0) -> hold camera steady and ensure textured surfaces are in view.
+918,30.8,0.8,146.8,0.0,0.1514,0.004,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=0.8) -> hold camera steady and ensure textured surfaces are in view.
+924,31.0,1.69,148.93,0.0,0.1681,0.014,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.7), uneven exposure (err=0.17) -> hold camera steady and ensure textured surfaces are in view."
+930,31.2,1.42,150.9,0.0,0.1835,0.032,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.4), uneven exposure (err=0.18) -> hold camera steady and ensure textured surfaces are in view."
+936,31.41,1.1,150.41,0.0,0.1797,0.024,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.1), uneven exposure (err=0.18) -> hold camera steady and ensure textured surfaces are in view."
+942,31.61,0.78,147.82,0.0,0.1594,0.007,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=0.8) -> hold camera steady and ensure textured surfaces are in view.
+948,31.81,1.73,142.97,0.0,0.1213,0.013,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.7) -> hold camera steady and ensure textured surfaces are in view.
+954,32.01,1.04,132.43,0.0,0.0387,0.027,1,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.0) -> hold camera steady and ensure textured surfaces are in view.
+960,32.21,0.68,127.84,0.0,0.0027,0.007,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=0.7) -> hold camera steady and ensure textured surfaces are in view.
+966,32.41,1.39,130.49,0.0,0.0235,0.017,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.4) -> hold camera steady and ensure textured surfaces are in view.
+972,32.61,1.02,149.43,0.0,0.172,0.017,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.0), uneven exposure (err=0.17) -> hold camera steady and ensure textured surfaces are in view."
+978,32.82,1.17,162.59,0.0,0.2752,0.008,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.2), uneven exposure (err=0.28) -> hold camera steady and ensure textured surfaces are in view."
+984,33.02,3.72,158.34,0.0,0.2419,0.126,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=3.7), uneven exposure (err=0.24) -> hold camera steady and ensure textured surfaces are in view."
+990,33.22,3.11,152.81,0.0,0.1985,0.323,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=3.1), uneven exposure (err=0.20) -> hold camera steady and ensure textured surfaces are in view."
+996,33.42,6.44,151.52,0.0,0.1884,0.625,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=6.4), uneven exposure (err=0.19) -> hold camera steady and ensure textured surfaces are in view."
+1002,33.62,2.52,150.13,0.0,0.1775,0.579,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=2.5), uneven exposure (err=0.18) -> hold camera steady and ensure textured surfaces are in view."
+1008,33.82,2.73,150.94,0.0,0.1838,0.234,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=2.7), uneven exposure (err=0.18) -> hold camera steady and ensure textured surfaces are in view."
+1014,34.02,3.48,151.78,0.0,0.1904,0.289,3,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=3.5), uneven exposure (err=0.19) -> hold camera steady and ensure textured surfaces are in view."
+1020,34.22,2.44,152.9,0.0,0.1992,0.183,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=2.4), uneven exposure (err=0.20) -> hold camera steady and ensure textured surfaces are in view."
+1026,34.43,6.13,154.12,0.0,0.2088,0.139,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=6.1), uneven exposure (err=0.21) -> hold camera steady and ensure textured surfaces are in view."
+1032,34.63,9.65,153.67,0.0,0.2053,0.218,3,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=9.7), uneven exposure (err=0.21) -> hold camera steady and ensure textured surfaces are in view."
+1038,34.83,0.51,155.92,0.0,0.2229,0.048,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.5), uneven exposure (err=0.22) -> hold camera steady and ensure textured surfaces are in view."
+1044,35.03,0.75,153.36,0.0,0.2029,0.004,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.8), uneven exposure (err=0.20) -> hold camera steady and ensure textured surfaces are in view."
+1050,35.23,3.25,150.93,0.0,0.1838,0.02,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=3.2), uneven exposure (err=0.18) -> hold camera steady and ensure textured surfaces are in view."
+1056,35.43,10.66,149.24,0.0,0.1705,0.1,2,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=10.7), uneven exposure (err=0.17) -> hold camera steady and ensure textured surfaces are in view."
+1062,35.63,3.06,148.52,0.0,0.1648,0.096,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=3.1), uneven exposure (err=0.16) -> hold camera steady and ensure textured surfaces are in view."
+1068,35.83,14.71,147.96,0.0001,0.1606,0.486,2,0,0.0,82.98,RED (Recapture),"Detected severe blur/low texture (sharpness=14.7), uneven exposure (err=0.16) -> hold camera steady and ensure textured surfaces are in view."
+1074,36.04,17.43,146.92,0.001,0.1533,1.081,7,0,0.0,82.49,RED (Recapture),Detected severe blur/low texture (sharpness=17.4) -> hold camera steady and ensure textured surfaces are in view.
+1080,36.24,3.82,146.31,0.001,0.1485,1.091,1,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=3.8) -> hold camera steady and ensure textured surfaces are in view.
+1086,36.44,5.71,146.09,0.002,0.1478,1.244,1,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=5.7) -> hold camera steady and ensure textured surfaces are in view.
+1092,36.64,4.72,146.66,0.0021,0.1524,1.476,4,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=4.7) -> hold camera steady and ensure textured surfaces are in view.
+1098,36.84,5.22,146.58,0.0024,0.152,1.626,2,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=5.2) -> hold camera steady and ensure textured surfaces are in view.
+1104,37.04,8.1,146.45,0.0025,0.151,0.809,5,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=8.1) -> hold camera steady and ensure textured surfaces are in view.
+1110,37.24,9.06,146.3,0.0022,0.1496,0.518,13,4,0.3077,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=9.1) -> hold camera steady and ensure textured surfaces are in view.
+1116,37.45,6.56,146.11,0.0015,0.1475,0.607,5,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=6.6) -> hold camera steady and ensure textured surfaces are in view.
+1122,37.65,3.16,146.8,0.0008,0.1522,0.909,2,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=3.2) -> hold camera steady and ensure textured surfaces are in view.
+1128,37.85,3.79,147.81,0.0007,0.16,0.887,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=3.8) -> hold camera steady and ensure textured surfaces are in view.
+1134,38.05,4.21,147.85,0.0008,0.1605,1.286,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=4.2), uneven exposure (err=0.16) -> hold camera steady and ensure textured surfaces are in view."
+1140,38.25,3.49,148.39,0.0008,0.1647,1.708,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=3.5), uneven exposure (err=0.16) -> hold camera steady and ensure textured surfaces are in view."
+1146,38.45,4.52,149.5,0.001,0.1735,1.745,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=4.5), uneven exposure (err=0.17) -> hold camera steady and ensure textured surfaces are in view."
+1152,38.65,3.81,151.16,0.0009,0.1865,1.016,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=3.8), uneven exposure (err=0.19) -> hold camera steady and ensure textured surfaces are in view."
+1158,38.85,5.79,152.65,0.0003,0.1976,1.537,2,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=5.8), uneven exposure (err=0.20) -> hold camera steady and ensure textured surfaces are in view."
+1164,39.06,6.48,151.76,0.0003,0.1906,2.299,9,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=6.5), uneven exposure (err=0.19) -> hold camera steady and ensure textured surfaces are in view."
+1170,39.26,13.11,150.7,0.0,0.1819,3.753,8,7,0.875,83.27,RED (Recapture),"Detected severe blur/low texture (sharpness=13.1), elevated motion (flow=3.8px), uneven exposure (err=0.18) -> hold camera steady and ensure textured surfaces are in view."
+1176,39.46,6.7,152.56,0.0,0.1965,7.399,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=6.7), fast camera movement (flow=7.4px), uneven exposure (err=0.20) -> hold camera steady and ensure textured surfaces are in view; slow down walking/panning speed."
+1182,39.66,4.23,159.36,0.0,0.2499,18.438,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=4.2), fast camera movement (flow=18.4px), uneven exposure (err=0.25) -> hold camera steady and ensure textured surfaces are in view; slow down walking/panning speed."
+1188,39.86,2.68,162.83,0.0033,0.2804,14.229,3,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=2.7), fast camera movement (flow=14.2px), uneven exposure (err=0.28) -> hold camera steady and ensure textured surfaces are in view; slow down walking/panning speed."
+1194,40.06,3.21,163.35,0.0,0.2812,5.668,4,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=3.2), elevated motion (flow=5.7px), uneven exposure (err=0.28) -> hold camera steady and ensure textured surfaces are in view."
+1200,40.26,4.04,162.52,0.0,0.2747,0.361,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=4.0), uneven exposure (err=0.27) -> hold camera steady and ensure textured surfaces are in view."
+1206,40.47,3.98,161.69,0.0,0.2682,0.29,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=4.0), uneven exposure (err=0.27) -> hold camera steady and ensure textured surfaces are in view."
+1212,40.67,10.57,160.96,0.0,0.2624,0.624,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=10.6), uneven exposure (err=0.26) -> hold camera steady and ensure textured surfaces are in view."
+1218,40.87,1.8,160.72,0.0,0.2606,0.405,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.8), uneven exposure (err=0.26) -> hold camera steady and ensure textured surfaces are in view."
+1224,41.07,3.47,163.26,0.0,0.2805,0.124,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=3.5), uneven exposure (err=0.28) -> hold camera steady and ensure textured surfaces are in view."
+1230,41.27,2.07,160.11,0.0,0.2558,0.444,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=2.1), uneven exposure (err=0.26) -> hold camera steady and ensure textured surfaces are in view."
+1236,41.47,0.68,157.55,0.0,0.2357,0.287,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.7), uneven exposure (err=0.24) -> hold camera steady and ensure textured surfaces are in view."
+1242,41.67,0.49,153.94,0.0,0.2074,0.008,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.5), uneven exposure (err=0.21) -> hold camera steady and ensure textured surfaces are in view."
+1248,41.87,0.39,147.81,0.0,0.1593,0.002,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=0.4) -> hold camera steady and ensure textured surfaces are in view.
+1254,42.08,0.34,143.08,0.0,0.1222,0.0,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=0.3) -> hold camera steady and ensure textured surfaces are in view.
+1260,42.28,0.69,137.5,0.0,0.0784,0.005,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=0.7) -> hold camera steady and ensure textured surfaces are in view.
+1266,42.48,1.18,125.27,0.0077,0.0252,0.092,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.2) -> hold camera steady and ensure textured surfaces are in view.
+1272,42.68,2.7,112.39,0.0072,0.1257,0.398,6,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=2.7) -> hold camera steady and ensure textured surfaces are in view.
+1278,42.88,7.91,107.07,0.0105,0.1707,2.13,18,15,0.8333,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=7.9), uneven exposure (err=0.17) -> hold camera steady and ensure textured surfaces are in view."
+1284,43.08,53.53,118.53,0.0133,0.0837,6.438,87,74,0.8506,80.67,RED (Recapture),Detected fast camera movement (flow=6.4px) -> slow down walking/panning speed.
+1290,43.28,83.02,126.76,0.0139,0.0197,8.816,343,343,1.0,83.46,RED (Recapture),Detected fast camera movement (flow=8.8px) -> slow down walking/panning speed.
+1296,43.49,72.73,131.71,0.0135,0.0464,12.172,357,350,0.9804,83.46,RED (Recapture),Detected fast camera movement (flow=12.2px) -> slow down walking/panning speed.
+1302,43.69,41.74,133.03,0.0115,0.0549,10.521,310,306,0.9871,83.46,RED (Recapture),"Detected moderate blur (sharpness=41.7), fast camera movement (flow=10.5px) -> slow down walking/panning speed."
+1308,43.89,30.83,132.16,0.0107,0.0473,4.91,356,351,0.986,50.0,AMBER (Review),"Detected moderate blur (sharpness=30.8), elevated motion (flow=4.9px) -> review segment before leaving site."
+1314,44.09,85.54,131.41,0.0131,0.0438,2.706,306,302,0.9869,31.0,GREEN (Good),Good capture quality — no action needed.
+1320,44.29,98.08,131.0,0.0128,0.0402,2.643,383,382,0.9974,29.15,GREEN (Good),Good capture quality — no action needed.
+1326,44.49,106.94,130.19,0.0118,0.0329,2.807,365,362,0.9918,34.16,GREEN (Good),Good capture quality — no action needed.
+1332,44.69,109.64,128.93,0.0103,0.0215,2.488,350,346,0.9886,24.86,GREEN (Good),Good capture quality — no action needed.
+1338,44.89,103.22,128.03,0.0088,0.0129,2.107,355,352,0.9915,17.24,GREEN (Good),Good capture quality — no action needed.
+1344,45.1,97.1,126.98,0.0085,0.0126,1.812,348,344,0.9885,16.57,GREEN (Good),Good capture quality — no action needed.
+1350,45.3,102.81,125.82,0.0087,0.0219,2.159,343,337,0.9825,17.36,GREEN (Good),Good capture quality — no action needed.
+1356,45.5,105.76,124.91,0.0089,0.0292,2.268,363,358,0.9862,19.18,GREEN (Good),Good capture quality — no action needed.
+1362,45.7,115.47,124.82,0.0093,0.0303,2.466,358,355,0.9916,24.27,GREEN (Good),Good capture quality — no action needed.
+1368,45.9,123.97,124.93,0.0095,0.0297,2.844,367,363,0.9891,35.39,GREEN (Good),Good capture quality — no action needed.
+1374,46.1,119.44,125.39,0.0096,0.0261,2.614,354,350,0.9887,28.32,GREEN (Good),Good capture quality — no action needed.
+1380,46.3,119.89,125.61,0.0098,0.0247,2.678,381,379,0.9948,30.17,GREEN (Good),Good capture quality — no action needed.
+1386,46.5,98.52,125.58,0.0099,0.0249,3.004,360,357,0.9917,41.26,AMBER (Review),Good capture quality — no action needed.
+1392,46.71,81.87,125.58,0.0102,0.0253,2.51,365,364,0.9973,25.45,GREEN (Good),Good capture quality — no action needed.
+1398,46.91,103.32,125.87,0.0107,0.0235,2.392,356,351,0.986,22.35,GREEN (Good),Good capture quality — no action needed.
+1404,47.11,107.84,126.65,0.011,0.0177,2.655,373,365,0.9786,29.5,GREEN (Good),Good capture quality — no action needed.
+1410,47.31,109.26,127.23,0.0111,0.0132,2.261,372,370,0.9946,19.0,GREEN (Good),Good capture quality — no action needed.
+1416,47.51,109.37,127.92,0.0115,0.0148,2.436,376,371,0.9867,23.49,GREEN (Good),Good capture quality — no action needed.
+1422,47.71,106.3,129.05,0.0113,0.0235,2.22,368,365,0.9918,17.97,GREEN (Good),Good capture quality — no action needed.
+1428,47.91,124.53,130.06,0.0116,0.0316,2.446,356,354,0.9944,23.75,GREEN (Good),Good capture quality — no action needed.
+1434,48.12,114.23,131.06,0.0115,0.0394,2.961,366,362,0.9891,39.58,AMBER (Review),Good capture quality — no action needed.
+1440,48.32,88.83,131.75,0.0115,0.0449,3.125,385,381,0.9896,46.42,AMBER (Review),Good capture quality — no action needed.
+1446,48.52,72.25,132.12,0.0117,0.0479,2.643,369,365,0.9892,29.15,GREEN (Good),Good capture quality — no action needed.
+1452,48.72,94.59,132.48,0.0119,0.051,1.888,362,358,0.989,16.74,GREEN (Good),Good capture quality — no action needed.
+1458,48.92,123.98,132.47,0.0123,0.0513,1.675,357,356,0.9972,16.54,GREEN (Good),Good capture quality — no action needed.
+1464,49.12,127.5,132.03,0.0126,0.0481,1.524,383,379,0.9896,16.54,GREEN (Good),Good capture quality — no action needed.
+1470,49.32,127.13,131.82,0.0133,0.0471,1.988,356,353,0.9916,16.96,GREEN (Good),Good capture quality — no action needed.
+1476,49.52,127.49,131.58,0.0149,0.0469,2.072,338,336,0.9941,17.16,GREEN (Good),Good capture quality — no action needed.
+1482,49.73,122.93,131.42,0.0156,0.0464,1.822,361,356,0.9861,16.59,GREEN (Good),Good capture quality — no action needed.
+1488,49.93,69.48,130.65,0.0143,0.039,2.131,258,252,0.9767,18.61,GREEN (Good),Good capture quality — no action needed.
+1494,50.13,112.23,129.89,0.017,0.0357,2.006,269,263,0.9777,17.0,GREEN (Good),Good capture quality — no action needed.
+1500,50.33,125.83,129.56,0.0177,0.0339,1.981,343,336,0.9796,16.95,GREEN (Good),Good capture quality — no action needed.
+1506,50.53,130.56,128.88,0.0191,0.0299,2.63,325,302,0.9292,28.77,GREEN (Good),Good capture quality — no action needed.
+1512,50.73,146.99,128.6,0.019,0.0276,2.816,353,350,0.9915,34.45,GREEN (Good),Good capture quality — no action needed.
+1518,50.93,150.7,128.46,0.0189,0.0264,2.578,377,372,0.9867,27.31,GREEN (Good),Good capture quality — no action needed.
+1524,51.14,153.43,128.42,0.0202,0.0274,2.463,367,362,0.9864,24.2,GREEN (Good),Good capture quality — no action needed.
+1530,51.34,147.91,128.5,0.0216,0.0295,2.543,341,324,0.9501,26.35,GREEN (Good),Good capture quality — no action needed.
+1536,51.54,124.24,128.4,0.0233,0.0304,2.014,352,345,0.9801,17.02,GREEN (Good),Good capture quality — no action needed.
+1542,51.74,127.13,128.63,0.0228,0.0316,2.312,354,334,0.9435,20.29,GREEN (Good),Good capture quality — no action needed.
+1548,51.94,91.08,128.46,0.0221,0.0296,2.92,347,338,0.9741,38.06,AMBER (Review),Good capture quality — no action needed.
+1554,52.14,116.46,127.87,0.0236,0.0264,3.533,318,306,0.9623,50.0,AMBER (Review),Detected elevated motion (flow=3.5px) -> review segment before leaving site.
+1560,52.34,135.95,127.58,0.0252,0.0258,4.168,330,316,0.9576,50.0,AMBER (Review),Detected elevated motion (flow=4.2px) -> review segment before leaving site.
+1566,52.54,117.76,126.76,0.0257,0.0315,4.297,310,297,0.9581,50.0,AMBER (Review),Detected elevated motion (flow=4.3px) -> review segment before leaving site.
+1572,52.75,99.05,126.54,0.0253,0.0328,3.779,298,270,0.906,50.0,AMBER (Review),Detected elevated motion (flow=3.8px) -> review segment before leaving site.
+1578,52.95,92.3,126.57,0.0253,0.0325,4.235,331,305,0.9215,50.0,AMBER (Review),Detected elevated motion (flow=4.2px) -> review segment before leaving site.
+1584,53.15,60.41,126.77,0.0234,0.0292,6.817,329,326,0.9909,82.58,RED (Recapture),Detected fast camera movement (flow=6.8px) -> slow down walking/panning speed.
+1590,53.35,115.91,126.53,0.0216,0.0292,6.698,280,267,0.9536,82.42,RED (Recapture),Detected fast camera movement (flow=6.7px) -> slow down walking/panning speed.
+1596,53.55,148.88,127.18,0.0218,0.0244,7.82,302,286,0.947,83.46,RED (Recapture),Detected fast camera movement (flow=7.8px) -> slow down walking/panning speed.
+1602,53.75,148.83,128.68,0.023,0.0322,8.918,285,280,0.9825,83.46,RED (Recapture),Detected fast camera movement (flow=8.9px) -> slow down walking/panning speed.
+1608,53.95,153.03,130.8,0.0251,0.0509,9.707,312,281,0.9006,83.46,RED (Recapture),Detected fast camera movement (flow=9.7px) -> slow down walking/panning speed.
+1614,54.16,150.27,133.24,0.0257,0.0707,8.908,322,316,0.9814,83.46,RED (Recapture),Detected fast camera movement (flow=8.9px) -> slow down walking/panning speed.
+1620,54.36,88.03,135.79,0.0256,0.0906,9.534,279,275,0.9857,83.46,RED (Recapture),Detected fast camera movement (flow=9.5px) -> slow down walking/panning speed.
+1626,54.56,25.88,137.91,0.0202,0.1019,7.484,134,127,0.9478,82.88,RED (Recapture),"Detected moderate blur (sharpness=25.9), fast camera movement (flow=7.5px) -> slow down walking/panning speed."
+1632,54.76,25.26,137.53,0.0201,0.0988,3.975,169,157,0.929,60.52,AMBER (Review),"Detected moderate blur (sharpness=25.3), elevated motion (flow=4.0px) -> review segment before leaving site."
+1638,54.96,14.25,136.61,0.0181,0.0895,4.134,178,155,0.8708,69.9,RED (Recapture),"Detected severe blur/low texture (sharpness=14.2), elevated motion (flow=4.1px) -> hold camera steady and ensure textured surfaces are in view."
+1644,55.16,43.62,135.32,0.0172,0.0785,3.851,101,90,0.8911,50.0,AMBER (Review),"Detected moderate blur (sharpness=43.6), elevated motion (flow=3.9px) -> review segment before leaving site."
+1650,55.36,53.44,134.88,0.0167,0.0745,3.468,212,195,0.9198,50.0,AMBER (Review),Good capture quality — no action needed.
+1656,55.56,20.21,134.94,0.0184,0.0767,4.563,155,131,0.8452,66.04,RED (Recapture),"Detected moderate blur (sharpness=20.2), elevated motion (flow=4.6px) -> review segment before leaving site."
+1662,55.77,13.28,135.22,0.021,0.0815,3.835,176,161,0.9148,70.55,RED (Recapture),"Detected severe blur/low texture (sharpness=13.3), elevated motion (flow=3.8px) -> hold camera steady and ensure textured surfaces are in view."
+1668,55.97,22.51,136.09,0.0233,0.0907,3.157,162,147,0.9074,64.62,AMBER (Review),Detected moderate blur (sharpness=22.5) -> review segment before leaving site.
+1674,56.17,25.33,134.39,0.022,0.0761,2.529,213,197,0.9249,49.42,AMBER (Review),Detected moderate blur (sharpness=25.3) -> review segment before leaving site.
+1680,56.37,29.9,134.0,0.0226,0.0736,2.828,214,204,0.9533,35.29,GREEN (Good),Detected moderate blur (sharpness=29.9) -> review segment before leaving site.
+1686,56.57,42.81,135.79,0.0186,0.0836,2.735,174,167,0.9598,31.88,GREEN (Good),Detected moderate blur (sharpness=42.8) -> review segment before leaving site.
+1692,56.77,11.4,136.86,0.0142,0.0876,3.86,145,130,0.8966,71.12,RED (Recapture),"Detected severe blur/low texture (sharpness=11.4), elevated motion (flow=3.9px) -> hold camera steady and ensure textured surfaces are in view."
+1698,56.97,23.23,137.52,0.0125,0.0911,2.581,133,124,0.9323,58.11,AMBER (Review),Detected moderate blur (sharpness=23.2) -> review segment before leaving site.
+1704,57.17,39.95,138.52,0.0099,0.0963,2.905,148,134,0.9054,37.51,AMBER (Review),Detected moderate blur (sharpness=40.0) -> review segment before leaving site.
+1710,57.38,37.15,139.59,0.0092,0.104,3.761,125,100,0.8,50.0,AMBER (Review),"Detected moderate blur (sharpness=37.1), elevated motion (flow=3.8px) -> review segment before leaving site."
+1716,57.58,28.59,139.83,0.0083,0.105,4.476,116,100,0.8621,54.08,AMBER (Review),"Detected moderate blur (sharpness=28.6), elevated motion (flow=4.5px) -> review segment before leaving site."
+1722,57.78,23.41,139.23,0.0069,0.0988,4.527,93,74,0.7957,63.06,AMBER (Review),"Detected moderate blur (sharpness=23.4), elevated motion (flow=4.5px) -> review segment before leaving site."
+1728,57.98,23.59,137.21,0.004,0.0801,5.163,18,14,0.7778,63.93,AMBER (Review),"Detected moderate blur (sharpness=23.6), elevated motion (flow=5.2px) -> review segment before leaving site."
+1734,58.18,23.71,133.62,0.0006,0.0486,9.181,9,7,0.7778,83.46,RED (Recapture),"Detected moderate blur (sharpness=23.7), fast camera movement (flow=9.2px) -> slow down walking/panning speed."
+1740,58.38,27.07,129.43,0.0,0.0151,4.421,7,0,0.0,57.05,AMBER (Review),"Detected moderate blur (sharpness=27.1), elevated motion (flow=4.4px) -> review segment before leaving site."
+1746,58.58,10.21,126.86,0.0,0.005,5.83,5,0,0.0,75.99,RED (Recapture),"Detected severe blur/low texture (sharpness=10.2), elevated motion (flow=5.8px) -> hold camera steady and ensure textured surfaces are in view."
+1752,58.79,27.09,125.43,0.0,0.0163,4.251,0,0,0.0,56.96,AMBER (Review),"Detected moderate blur (sharpness=27.1), elevated motion (flow=4.3px) -> review segment before leaving site."
+1758,58.99,12.59,125.26,0.0,0.0176,4.363,0,0,0.0,70.65,RED (Recapture),"Detected severe blur/low texture (sharpness=12.6), elevated motion (flow=4.4px) -> hold camera steady and ensure textured surfaces are in view."
+1764,59.19,40.63,125.3,0.0,0.0173,4.97,1,0,0.0,50.0,AMBER (Review),"Detected moderate blur (sharpness=40.6), elevated motion (flow=5.0px) -> review segment before leaving site."
+1770,59.39,34.47,125.59,0.0002,0.0152,9.296,0,0,0.0,83.46,RED (Recapture),"Detected moderate blur (sharpness=34.5), fast camera movement (flow=9.3px) -> slow down walking/panning speed."
+1776,59.59,22.19,125.83,0.0002,0.0134,7.121,1,0,0.0,82.98,RED (Recapture),"Detected moderate blur (sharpness=22.2), fast camera movement (flow=7.1px) -> slow down walking/panning speed."
+1782,59.79,45.42,126.08,0.0001,0.0112,6.645,2,0,0.0,82.35,RED (Recapture),Detected fast camera movement (flow=6.6px) -> slow down walking/panning speed.
+1788,59.99,38.45,126.19,0.0002,0.0105,6.976,0,0,0.0,82.79,RED (Recapture),"Detected moderate blur (sharpness=38.5), fast camera movement (flow=7.0px) -> slow down walking/panning speed."
+1794,60.19,22.11,126.63,0.0005,0.0073,8.794,0,0,0.0,83.46,RED (Recapture),"Detected moderate blur (sharpness=22.1), fast camera movement (flow=8.8px) -> slow down walking/panning speed."
+1800,60.4,16.36,127.05,0.0031,0.0066,6.959,2,0,0.0,82.77,RED (Recapture),"Detected severe blur/low texture (sharpness=16.4), fast camera movement (flow=7.0px) -> hold camera steady and ensure textured surfaces are in view; slow down walking/panning speed."
+1806,60.6,17.14,128.02,0.0038,0.0078,6.569,1,0,0.0,82.54,RED (Recapture),"Detected severe blur/low texture (sharpness=17.1), fast camera movement (flow=6.6px) -> hold camera steady and ensure textured surfaces are in view; slow down walking/panning speed."
+1812,60.8,1.27,124.38,0.0,0.0245,2.642,0,0,0.0,77.36,RED (Recapture),Detected severe blur/low texture (sharpness=1.3) -> hold camera steady and ensure textured surfaces are in view.
+1818,61.0,1.38,119.95,0.0,0.0592,0.026,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.4) -> hold camera steady and ensure textured surfaces are in view.
+1824,61.2,1.45,124.47,0.0,0.0237,0.04,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.4) -> hold camera steady and ensure textured surfaces are in view.
+1830,61.4,1.85,128.33,0.0,0.0065,0.033,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.9) -> hold camera steady and ensure textured surfaces are in view.
+1836,61.6,4.89,126.59,0.0,0.0072,0.862,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=4.9) -> hold camera steady and ensure textured surfaces are in view.
+1842,61.81,2.12,117.41,0.0,0.0791,1.038,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=2.1) -> hold camera steady and ensure textured surfaces are in view.
+1848,62.01,1.83,108.98,0.0,0.1452,0.23,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.8) -> hold camera steady and ensure textured surfaces are in view.
+1854,62.21,1.35,86.39,0.0,0.3224,0.234,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.4), poor lighting/exposure (err=0.32) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1860,62.41,0.74,57.63,0.0,0.548,0.019,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.7), poor lighting/exposure (err=0.55) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1866,62.61,0.7,55.55,0.0,0.5643,0.001,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.7), poor lighting/exposure (err=0.56) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1872,62.81,0.68,62.28,0.0,0.5115,0.001,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.7), poor lighting/exposure (err=0.51) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1878,63.01,0.63,65.59,0.0,0.4856,0.001,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.6), poor lighting/exposure (err=0.49) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1884,63.21,0.6,68.54,0.0,0.4624,0.001,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.6), poor lighting/exposure (err=0.46) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1890,63.42,0.57,59.47,0.0,0.5336,0.001,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.6), poor lighting/exposure (err=0.53) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1896,63.62,0.47,51.56,0.0,0.5956,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.5), poor lighting/exposure (err=0.60) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1902,63.82,0.33,49.69,0.0,0.6102,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.3), poor lighting/exposure (err=0.61) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1908,64.02,0.26,50.58,0.0,0.6033,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.3), poor lighting/exposure (err=0.60) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1914,64.22,0.25,51.21,0.0,0.5983,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.2), poor lighting/exposure (err=0.60) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1920,64.42,0.17,52.29,0.0,0.5899,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.2), poor lighting/exposure (err=0.59) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1926,64.62,0.17,53.39,0.0,0.5812,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.2), poor lighting/exposure (err=0.58) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1932,64.83,0.16,55.17,0.0,0.5673,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.2), poor lighting/exposure (err=0.57) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1938,65.03,0.16,57.91,0.0,0.5458,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.2), poor lighting/exposure (err=0.55) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1944,65.23,0.13,58.68,0.0,0.5397,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.1), poor lighting/exposure (err=0.54) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1950,65.43,0.14,58.69,0.0,0.5397,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.1), poor lighting/exposure (err=0.54) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1956,65.63,0.15,57.71,0.0,0.5473,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.1), poor lighting/exposure (err=0.55) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1962,65.83,0.18,54.32,0.0,0.574,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.2), poor lighting/exposure (err=0.57) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1968,66.03,0.21,50.88,0.0,0.601,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.2), poor lighting/exposure (err=0.60) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1974,66.23,0.24,48.45,0.0,0.62,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.2), poor lighting/exposure (err=0.62) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1980,66.44,0.24,42.98,0.0,0.6629,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.2), poor lighting/exposure (err=0.66) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1986,66.64,0.68,81.73,0.0,0.359,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.7), poor lighting/exposure (err=0.36) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1992,66.84,0.42,181.83,0.0,0.4262,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.4), poor lighting/exposure (err=0.43) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+1998,67.04,0.54,178.24,0.0,0.3979,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.5), poor lighting/exposure (err=0.40) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+2004,67.24,0.46,132.92,0.0,0.0425,0.0,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=0.5) -> hold camera steady and ensure textured surfaces are in view.
+2010,67.44,0.52,150.01,0.0,0.1765,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.5), uneven exposure (err=0.18) -> hold camera steady and ensure textured surfaces are in view."
+2016,67.64,0.47,169.18,0.0,0.3269,0.001,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.5), poor lighting/exposure (err=0.33) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+2022,67.84,0.84,167.29,0.0,0.3121,0.007,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.8), poor lighting/exposure (err=0.31) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+2028,68.05,0.82,177.03,0.0,0.3885,0.01,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.8), poor lighting/exposure (err=0.39) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+2034,68.25,1.0,158.11,0.0,0.2401,0.007,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.0), uneven exposure (err=0.24) -> hold camera steady and ensure textured surfaces are in view."
+2040,68.45,1.0,149.22,0.0,0.1704,0.01,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.0), uneven exposure (err=0.17) -> hold camera steady and ensure textured surfaces are in view."
+2046,68.65,0.86,141.3,0.0,0.1082,0.004,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=0.9) -> hold camera steady and ensure textured surfaces are in view.
+2052,68.85,0.55,107.75,0.0,0.1549,0.001,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=0.6) -> hold camera steady and ensure textured surfaces are in view.
+2058,69.05,1.24,118.69,0.0097,0.0788,0.125,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.2) -> hold camera steady and ensure textured surfaces are in view.
+2064,69.25,0.68,156.64,0.0086,0.2372,0.272,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.7), uneven exposure (err=0.24) -> hold camera steady and ensure textured surfaces are in view."
+2070,69.46,1.16,173.58,0.0071,0.3685,0.006,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.2), poor lighting/exposure (err=0.37) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+2076,69.66,0.14,212.11,0.0,0.6636,0.007,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.1), poor lighting/exposure (err=0.66) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+2082,69.86,0.59,183.09,0.0,0.436,0.0,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.6), poor lighting/exposure (err=0.44) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+2088,70.06,0.93,140.25,0.0,0.1,0.001,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=0.9) -> hold camera steady and ensure textured surfaces are in view.
+2094,70.26,1.08,124.8,0.0,0.0212,0.027,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.1) -> hold camera steady and ensure textured surfaces are in view.
+2100,70.46,1.21,119.69,0.0,0.0612,0.072,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.2) -> hold camera steady and ensure textured surfaces are in view.
+2106,70.66,1.22,124.47,0.0,0.0238,0.206,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.2) -> hold camera steady and ensure textured surfaces are in view.
+2112,70.86,1.15,138.7,0.0308,0.1186,0.194,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=1.1) -> hold camera steady and ensure textured surfaces are in view.
+2118,71.07,0.91,156.8,0.1405,0.3703,0.145,3,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=0.9), poor lighting/exposure (err=0.37) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+2124,71.27,1.4,163.79,0.0195,0.3041,0.045,0,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=1.4), poor lighting/exposure (err=0.30) -> hold camera steady and ensure textured surfaces are in view; add lighting or avoid pointing at bright glare."
+2130,71.47,2.41,157.98,0.0275,0.2665,0.129,10,9,0.9,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=2.4), uneven exposure (err=0.27) -> hold camera steady and ensure textured surfaces are in view."
+2136,71.67,3.39,146.05,0.0219,0.1674,0.253,2,0,0.0,83.46,RED (Recapture),"Detected severe blur/low texture (sharpness=3.4), uneven exposure (err=0.17) -> hold camera steady and ensure textured surfaces are in view."
+2142,71.87,5.79,138.29,0.0122,0.0968,0.418,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=5.8) -> hold camera steady and ensure textured surfaces are in view.
+2148,72.07,4.38,138.24,0.0058,0.09,0.427,0,0,0.0,83.46,RED (Recapture),Detected severe blur/low texture (sharpness=4.4) -> hold camera steady and ensure textured surfaces are in view.
+2154,72.27,17.71,140.41,0.0032,0.1045,0.742,0,0,0.0,82.44,RED (Recapture),Detected severe blur/low texture (sharpness=17.7) -> hold camera steady and ensure textured surfaces are in view.
+2160,72.48,24.0,137.09,0.0018,0.077,2.261,41,40,0.9756,55.9,AMBER (Review),Detected moderate blur (sharpness=24.0) -> review segment before leaving site.
+2166,72.68,30.79,133.77,0.0003,0.0495,2.578,92,91,0.9891,27.31,GREEN (Good),Detected moderate blur (sharpness=30.8) -> review segment before leaving site.
+2172,72.88,27.22,131.85,0.0001,0.0342,2.403,75,75,1.0,39.7,AMBER (Review),Detected moderate blur (sharpness=27.2) -> review segment before leaving site.
+2178,73.08,30.27,130.42,0.0001,0.023,2.367,91,91,1.0,23.03,GREEN (Good),Detected moderate blur (sharpness=30.3) -> review segment before leaving site.
