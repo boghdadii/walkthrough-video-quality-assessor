@@ -4,8 +4,8 @@ import pandas as pd
 from pathlib import Path
 
 
-def extract_video_metrics(video_path: str, output_csv: str, target_fps: int = 5) -> pd.DataFrame:
-    cap = cv2.VideoCapture(video_path)
+def extract_single_video(video_path: Path, target_fps: int = 5) -> list[dict]:
+    cap = cv2.VideoCapture(str(video_path))
     if not cap.isOpened():
         raise FileNotFoundError(f"Could not open video: {video_path}")
 
@@ -29,24 +29,20 @@ def extract_video_metrics(video_path: str, output_csv: str, target_fps: int = 5)
             frame_idx += 1
             continue
 
-        # Resize to 640px width for fast, consistent optical flow & ORB
         h, w = frame.shape[:2]
         scale = 640.0 / w
         resized = cv2.resize(frame, (640, int(h * scale)))
         gray = cv2.cvtColor(resized, cv2.COLOR_BGR2GRAY)
 
-        # 1. Sharpness (Laplacian variance — lower means blurrier)
         sharpness = float(cv2.Laplacian(gray, cv2.CV_64F).var())
-
-        # 2. Exposure (mean brightness + % of clipped dark/bright pixels)
         mean_brightness = float(np.mean(gray))
         clipped_ratio = float(np.mean((gray < 15) | (gray > 240)))
         exposure_error = abs(mean_brightness - 127.5) / 127.5 + clipped_ratio
 
-        # 3. Motion & Downstream Tracking Proxy (compared to previous sampled frame)
         kp, des = orb.detectAndCompute(gray, None)
         motion_mag = 0.0
         good_matches = 0
+        ambiguity_ratio = 0.0
         inlier_count = 0
         inlier_ratio = 0.0
 
@@ -59,8 +55,15 @@ def extract_video_metrics(video_path: str, output_csv: str, target_fps: int = 5)
 
             if prev_des is not None and des is not None and len(prev_des) >= 4 and len(des) >= 4:
                 raw_matches = bf.knnMatch(prev_des, des, k=2)
-                good = [m for pair in raw_matches if len(pair) == 2 for m, n in [pair] if m.distance < 0.75 * n.distance]
+                valid_pairs = [pair for pair in raw_matches if len(pair) == 2]
+                good = [m for m, n in valid_pairs if m.distance < 0.75 * n.distance]
                 good_matches = len(good)
+
+                # Repetitiveness / match ambiguity proxy (higher = more ambiguous/repetitive features)
+                if len(valid_pairs) > 0:
+                    ambiguity_ratio = 1.0 - (good_matches / len(valid_pairs))
+                else:
+                    ambiguity_ratio = 1.0
 
                 if good_matches >= 8:
                     src_pts = np.float32([prev_kp[m.queryIdx].pt for m in good]).reshape(-1, 1, 2)
@@ -69,8 +72,11 @@ def extract_video_metrics(video_path: str, output_csv: str, target_fps: int = 5)
                     if mask is not None:
                         inlier_count = int(mask.sum())
                         inlier_ratio = inlier_count / good_matches
+            else:
+                ambiguity_ratio = 1.0
 
         records.append({
+            "video_name": video_path.name,
             "frame_idx": frame_idx,
             "time_sec": round(frame_idx / orig_fps, 2),
             "sharpness": round(sharpness, 2),
@@ -78,6 +84,7 @@ def extract_video_metrics(video_path: str, output_csv: str, target_fps: int = 5)
             "clipped_ratio": round(clipped_ratio, 4),
             "exposure_error": round(exposure_error, 4),
             "motion_mag": round(motion_mag, 3),
+            "ambiguity_ratio": round(ambiguity_ratio, 4),
             "good_matches": good_matches,
             "inlier_count": inlier_count,
             "inlier_ratio": round(inlier_ratio, 4),
@@ -88,14 +95,29 @@ def extract_video_metrics(video_path: str, output_csv: str, target_fps: int = 5)
         frame_idx += 1
 
     cap.release()
-    df = pd.DataFrame(records)
+    return records
+
+
+def extract_all_videos(data_dir: str = "data", output_csv: str = "outputs/frame_metrics.csv", target_fps: int = 5) -> pd.DataFrame:
+    video_files = sorted(
+        list(Path(data_dir).glob("*.mp4")) + list(Path(data_dir).glob("*.mov"))
+    )
+    if not video_files:
+        raise FileNotFoundError(f"No .mp4 or .mov files found in {data_dir}/")
+
+    all_records = []
+    for vf in video_files:
+        print(f"Processing {vf.name}...")
+        all_records.extend(extract_single_video(vf, target_fps=target_fps))
+
+    df = pd.DataFrame(all_records)
     Path(output_csv).parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(output_csv, index=False)
 
-    print(f"Processed {len(df)} sampled frames -> {output_csv}")
-    print(df[["sharpness", "exposure_error", "motion_mag", "inlier_count"]].describe().round(2))
+    print(f"\nProcessed {len(df)} total frames across {len(video_files)} video(s) -> {output_csv}")
+    print(df.groupby("video_name")[["sharpness", "motion_mag", "ambiguity_ratio", "inlier_count"]].mean().round(2))
     return df
 
 
 if __name__ == "__main__":
-    extract_video_metrics("data/walkthrough.mp4", "outputs/frame_metrics.csv", target_fps=5)
+    extract_all_videos("data", "outputs/frame_metrics.csv", target_fps=5)
